@@ -25,7 +25,7 @@ export default function Contact() {
     >
       <div className="reveal mx-auto grid max-w-6xl gap-12 lg:grid-cols-2 lg:gap-24">
         <SectionHeader
-          numeral="V"
+          numeral="VI"
           label="Contact"
           intro="I'm always interested in connecting with other people in technology, learning from others, and exploring new opportunities."
         >

@@ -1,4 +1,5 @@
 import SectionHeader, { Accent } from "@/components/SectionHeader";
+import Scrapbook from "@/components/Scrapbook";
 
 export default function Education() {
   return (
@@ -53,6 +54,8 @@ export default function Education() {
             </div>
           </div>
         </div>
+
+        <Scrapbook />
       </div>
     </section>
   );

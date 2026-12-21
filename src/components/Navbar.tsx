@@ -9,6 +9,7 @@ const links = [
   { href: "#tech-stack", label: "Tech Stack" },
   { href: "#projects", label: "Projects" },
   { href: "#education", label: "Education" },
+  { href: "#certificates", label: "Certificates" },
   { href: "#contact", label: "Contact" },
 ];
 
@@ -28,14 +29,14 @@ export default function Navbar() {
           Karl Malone
         </a>
 
-        <div className="flex items-center gap-3 md:gap-8">
+        <div className="flex items-center gap-3 md:gap-6 lg:gap-8">
           {/* Navigation links */}
-          <div className="hidden items-center gap-8 text-sm text-silver-400 md:flex">
+          <div className="hidden items-center gap-6 text-sm text-silver-400 md:flex lg:gap-8">
             {links.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
-                className="transition hover:text-forest-400"
+                className="whitespace-nowrap transition hover:text-forest-400"
               >
                 {link.label}
               </a>

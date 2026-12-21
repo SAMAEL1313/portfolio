@@ -4,6 +4,7 @@ import TechStack from "@/components/TechStack";
 import Projects from "@/components/Projects";
 import BackgroundMusic from "@/components/BackgroundMusic";
 import Education from "@/components/Education";
+import Certificates from "@/components/Certificates";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
@@ -98,6 +99,7 @@ export default function Home() {
 				<TechStack />
 				<Projects />
 				<Education />
+				<Certificates />
 				<Contact />
 				<Footer />
 
