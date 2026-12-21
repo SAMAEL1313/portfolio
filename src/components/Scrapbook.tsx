@@ -151,8 +151,8 @@ export default function Scrapbook() {
       </h3>
 
       <p className="mt-3 max-w-xl text-base text-silver-400">
-        Snapshots and stops from our CET Educational Tour — click any photo to
-        view it up close.
+        Snapshots and stops from our Educational Tour — click any photo to
+        view up close.
       </p>
 
       {entries.length === 0 ? (
