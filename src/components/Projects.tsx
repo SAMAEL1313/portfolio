@@ -21,6 +21,15 @@ const projects = [
     tags: ["JavaScript", "HTML", "CSS"],
     github: "https://github.com/SAMAEL1313/Chickenswag",
   },
+  {
+    numeral: "III",
+    name: "SmartRoomCtrl",
+    category: "IoT Dashboard",
+    description:
+      "A web dashboard for controlling and monitoring a smart room—showing room darkness, occupancy, and light status, with manual switching or automatic lighting control from the browser.",
+    tags: ["Next.js", "TypeScript", "React", "Tailwind CSS", "IoT"],
+    github: "https://github.com/SAMAEL1313/SmartRoomCtrl",
+  },
 ];
 
 export default function Projects() {
@@ -50,11 +59,11 @@ export default function Projects() {
           </a>
         </div>
 
-        <div className="mt-12 grid gap-6 md:grid-cols-2">
+        <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {projects.map((project) => (
             <article
               key={project.name}
-              className="group relative flex flex-col overflow-hidden rounded-3xl border border-forest-900/30 bg-forest-950/10 p-8 transition duration-300 hover:-translate-y-2 hover:border-forest-500 hover:shadow-[0_0_30px_var(--glow)] lg:p-10"
+              className="group relative flex flex-col overflow-hidden rounded-3xl border border-forest-900/30 bg-forest-950/10 p-8 transition duration-300 hover:-translate-y-2 hover:border-forest-500 hover:shadow-[0_0_30px_var(--glow)]"
             >
               {/* Corner glow */}
               <div className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full bg-[radial-gradient(circle,var(--glow-soft),transparent_70%)] opacity-50 transition duration-500 group-hover:opacity-100" />
