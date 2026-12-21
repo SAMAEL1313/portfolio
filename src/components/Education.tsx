@@ -13,7 +13,7 @@ export default function Education() {
 
         {/* Timeline */}
         <div className="relative mt-12">
-          <div className="absolute bottom-0 left-0 top-0 hidden w-px bg-gradient-to-b from-forest-500 via-silver-600/40 to-transparent md:block" />
+          <div className="absolute bottom-0 left-0 top-0 hidden w-px bg-linear-to-b from-forest-500 via-silver-600/40 to-transparent md:block" />
 
           <div className="relative md:pl-12">
             <span className="absolute left-0 top-9 hidden h-2.5 w-2.5 -translate-x-1 rounded-full bg-forest-500 md:block">

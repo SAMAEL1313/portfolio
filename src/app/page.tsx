@@ -43,7 +43,7 @@ export default function Home() {
 						<source src="/images/hero-bg.mp4" type="video/mp4" />
 					</video>
 
-					<div className="absolute inset-0 z-0 bg-[var(--hero-veil)] transition-colors duration-500" />
+					<div className="absolute inset-0 z-0 bg-var(--hero-veil) transition-colors duration-500" />
 
 					{/* Slow orbiting rings */}
 					<div aria-hidden="true" className="animate-spin-slow absolute right-[8%] top-32 z-0 hidden h-72 w-72 rounded-full border border-dashed border-silver-500/20 sm:block" />
