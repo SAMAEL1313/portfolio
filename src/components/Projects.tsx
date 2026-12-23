@@ -30,6 +30,15 @@ const projects = [
     tags: ["Next.js", "TypeScript", "React", "Tailwind CSS", "IoT"],
     github: "https://github.com/SAMAEL1313/SmartRoomCtrl",
   },
+  {
+    numeral: "IV",
+    name: "Jana's Boutique",
+    category: "E-Commerce App",
+    description:
+      "An online boutique storefront and admin dashboard with product catalog management, checkout with automated email receipts, and cloud image storage powered by Supabase.",
+    tags: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "Framer Motion"],
+    github: "https://github.com/SAMAEL1313/jana-s-boutique-ver2.0",
+  },
 ];
 
 export default function Projects() {
@@ -59,11 +68,11 @@ export default function Projects() {
           </a>
         </div>
 
-        <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-12 grid gap-6 md:grid-cols-2">
           {projects.map((project) => (
             <article
               key={project.name}
-              className="group relative flex flex-col overflow-hidden rounded-3xl border border-forest-900/30 bg-forest-950/10 p-8 transition duration-300 hover:-translate-y-2 hover:border-forest-500 hover:shadow-[0_0_30px_var(--glow)]"
+              className="group relative flex flex-col overflow-hidden rounded-3xl border border-forest-900/30 bg-forest-950/10 p-8 transition duration-300 hover:-translate-y-2 hover:border-forest-500 hover:shadow-[0_0_30px_var(--glow)] lg:p-10"
             >
               {/* Corner glow */}
               <div className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full bg-[radial-gradient(circle,var(--glow-soft),transparent_70%)] opacity-50 transition duration-500 group-hover:opacity-100" />
